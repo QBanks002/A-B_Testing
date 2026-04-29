@@ -1,0 +1,6 @@
+Metric,Control Mean,Test Mean,p-value,Significant,Cohen's d,Effect Magnitude
+Purchase,522.79,521.23,0.9761,NO,-0.0079,Negligible
+Website Clicks,5320.79,6032.33,0.1204,NO,0.4105,Small
+Conversion Rate,11.48,9.23,0.139,NO,-0.3893,Small
+CTR,5.1,10.24,0.0002,YES ✓,1.0288,Large
+Cost/Purchase,5.05,5.9,0.1963,NO,0.3413,Small
